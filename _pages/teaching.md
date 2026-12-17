@@ -5,7 +5,7 @@ permalink: /teaching/
 author_profile: true
 ---
 
-### Since 2024: Trinity College Dublin, Dublin, Ireland
+### 2024-2026: Trinity College Dublin, Dublin, Ireland
 * Comparative Sociology of Europe \| Course Convenor \| Bachelor's level course 
 * Social Stratification & Inequality \| Course Convenor \| Bachelor's level course 
 * Introduction to Social Demography \| Course Convenor \| Bachelor's level course 
