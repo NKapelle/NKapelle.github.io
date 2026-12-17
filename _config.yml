@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dr Nicole Kapelle"
 title_separator          : "-"
 name                     : &name "Dr Nicole Kapelle"
-description              : &description "Dr Nicole Kapelle is a quantitative sociologist and social demographer at Humboldt-Universität zu Berlin. She seeks to understand the causes and consequences of social inequalities over and between life courses of individuals with a particular focus on subjective and economic wellbeing, gender, work, and the family."
+description              : &description "Dr Nicole Kapelle is a quantitative sociologist and social demographer. She seeks to understand the causes and consequences of social inequalities over and between life courses of individuals with a particular focus on subjective and economic wellbeing, gender, work, and the family."
 url                      : https://NKapelle.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "NKapelle/NKapelle.github.io"
@@ -85,11 +85,11 @@ author:
   name             : "Dr Nicole Kapelle"
   avatar           : "profile.png"
   bio              : "Sociologist and Social Demographer"
-  location         : "Dublin, Ireland"
+  location         : "Vienna, Austria"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.de/citations?user=HZ8oFGkAAAAJ&hl=en"
-  email            : "nicole.kapelle@tcd.ie"
+  email            : "nicole.kapelle@univie.ac.at"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
