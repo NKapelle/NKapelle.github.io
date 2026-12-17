@@ -4,12 +4,15 @@ title: "Contact"
 ---
 
 Dr Nicole Kapelle  
-Department of Sociology   
-3 College Green   
-Trinity College   
-Dublin 2   
-Ireland   
+
+University of Vienna
+Department of Sociology
+Rooseveltplatz 2
+1090 Vienna
++43-1-4277-49201
+soziologie(at)univie.ac.at
+  
 
 ___________________________________
  
-**Email:** nicole (dot) kapelle (at) tcd (dot) ie  
+**Email:** nicole (dot) kapelle (at) univie (dot) ac (dot) at  
